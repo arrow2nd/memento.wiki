@@ -15,3 +15,35 @@ OneDriveで同期している場合などは、起動時にこんなダイアロ
 > この際「2025-04」みたいな日付のフォルダではなく、その1つ上のフォルダ (たぶん「VRChat」って名前のはず) を選んでください。
 
 <img width="474" alt="image" src="https://github.com/user-attachments/assets/3cd9db77-8340-46c5-bedf-3e501fcba13b" />
+
+# 🔧 自動起動の設定
+
+`Windowsキー + R` を押してファイル名を指定して実行を開きます。
+入力欄に以下を入力してEnterを押してください。
+```
+shell:startup
+```
+
+<img width="324" alt="image" src="https://github.com/user-attachments/assets/470e02b9-8e8b-481c-83e1-864a12bc691d" />
+
+するとスタートアップフォルダが開くはずです。
+
+<img width="804" alt="image" src="https://github.com/user-attachments/assets/e52db3d0-fe3b-4315-896e-b44b9d7f9be2" />
+
+なんか良い感じのところに置いた memento の実行ファイルを右クリックして、「その他のオプションを確認」をクリックします。
+
+<img width="357" alt="image" src="https://github.com/user-attachments/assets/f342567d-aef3-401e-ae2c-403b6bcd417a" />
+
+メニューが変わるので、「ショートカットを作成」をクリックします。
+
+<img width="310" alt="image" src="https://github.com/user-attachments/assets/5c661a9a-450f-44a1-a200-cb9c6221a89b" />
+
+ショートカットが作成されるので、それをスタートアップフォルダへ移動させます。
+
+<img width="1273" alt="image" src="https://github.com/user-attachments/assets/a07f6332-b9b7-414c-b8ef-d23bf683a7b9" />
+
+これで自動で起動するようになります 🙌
+
+> [!IMPORTANT]  
+> なんか良い感じのところに置いた memento の実行ファイルは削除しないでください！
+> 新しいバージョンに移行する際や、実行ファイルの場所を移動した際には、前のショートカットを削除してこの手順をやり直す必要があります (たぶん)
