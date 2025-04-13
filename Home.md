@@ -1,6 +1,21 @@
 # 📝 概要
+
 ![Frame 7](https://github.com/user-attachments/assets/1d4f7230-0c95-49df-953e-f84fc2431051)
 ![Frame 8](https://github.com/user-attachments/assets/4d92bd4a-1d2e-41d1-a4f8-b57f6a3f32a2)
+
+# 🏃 実行手順
+
+ダウンロードした実行ファイルを起動するとこんなダイアログが出るかもしれません。
+
+![image](https://github.com/user-attachments/assets/c267bcf3-52d2-4e73-bfeb-b8528bd09244)
+
+「詳細情報」をクリックすると実行ボタンが出てきます。
+「実行」をクリックすることで起動できます。
+
+> [!CAUTION]
+> 悪意のあるプログラムではありませんが、実行は自己責任でお願いします。
+
+![image](https://github.com/user-attachments/assets/3892b0f8-c5ea-4674-9bce-6bded733253f)
 
 # 🖼 写真フォルダの設定
 
