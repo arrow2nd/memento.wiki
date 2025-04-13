@@ -28,7 +28,7 @@ shell:startup
 
 するとスタートアップフォルダが開くはずです。
 
-<img width="804" alt="image" src="https://github.com/user-attachments/assets/e52db3d0-fe3b-4315-896e-b44b9d7f9be2" />
+<img width="804" alt="image" src="https://github.com/user-attachments/assets/36caddd7-4c43-4bc9-8dd6-fc1277147725" />
 
 なんか良い感じのところに置いた memento の実行ファイルを右クリックして、「その他のオプションを確認」をクリックします。
 
