@@ -98,8 +98,20 @@ shell:startup
 
 まず、タスクトレイに memento がいないか確認してみてください。
 
+![Group 14](https://github.com/user-attachments/assets/f27d02d6-87b1-4f62-896b-ab3d43b7b060)
+
 いたら既に起動しているので、「OK」で消しちゃっていいやつです。
+
+#### いない……
+`Windowsキー + R` を押してファイル名を指定して実行を開きます。 入力欄に以下を入力してEnterを押してください。
 
 ```
 %userprofile%\AppData\Roaming\memento
 ```
+
+するとエクスプローラが開くので、`memento.lock` というファイルを削除します。
+
+![スクリーンショット](https://github.com/user-attachments/assets/aee48c29-b30e-4a57-ba0e-f4a83da27e92)
+
+これで PC を再起動するか、手動で memento の exe ファイルをダブルクリックしてみてください。
+きっと起動するはずです。
