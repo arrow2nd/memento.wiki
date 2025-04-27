@@ -28,6 +28,23 @@
 
 ![image](https://github.com/user-attachments/assets/3892b0f8-c5ea-4674-9bce-6bded733253f)
 
+## 🆙 アップデート方法
+はじめに起動中の memento を終了しておきます。
+
+![Group 11](https://github.com/user-attachments/assets/baded189-8cff-437e-8c88-e408c68e0779)
+
+ダウンロードした zip を展開し、中身の exe ファイルを旧バージョンの exe ファイルを置いていた場所に移動します。
+
+![Group 12](https://github.com/user-attachments/assets/07f3217c-8e06-4547-a971-541f920b2346)
+
+上書き確認が出るはずなので、上書きしちゃいます。
+
+![Group 13](https://github.com/user-attachments/assets/84b8c92a-57ab-4066-83c4-d0b97740acc6)
+
+このまま VRChat をする場合は、上書き後の exe ファイルをダブルクリックして起動してあげてください。
+
+再起動すれば自動で最新バージョンの memento が起動します。
+
 ## ❓ こまったときは
 ### 写真フォルダの設定がわからん
 
@@ -73,24 +90,6 @@ shell:startup
 
 > [!IMPORTANT]  
 > なんか良い感じのところに置いた memento の実行ファイルは削除しないでください！
-
-### アップデートしたい！
-
-はじめに起動中の memento を終了しておきます。
-
-![Group 11](https://github.com/user-attachments/assets/baded189-8cff-437e-8c88-e408c68e0779)
-
-ダウンロードした zip を展開し、中身の exe ファイルを旧バージョンの exe ファイルを置いていた場所に移動します。
-
-![Group 12](https://github.com/user-attachments/assets/07f3217c-8e06-4547-a971-541f920b2346)
-
-上書き確認が出るはずなので、上書きしちゃいます。
-
-![Group 13](https://github.com/user-attachments/assets/84b8c92a-57ab-4066-83c4-d0b97740acc6)
-
-このまま VRChat をする場合は、上書き後の exe ファイルをダブルクリックして起動してあげてください。
-
-再起動すれば自動で最新バージョンの memento が起動します。
 
 ### 「既に起動しています！」ってエラーが出る
 
