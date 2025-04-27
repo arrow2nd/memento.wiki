@@ -94,6 +94,12 @@ shell:startup
 
 ### 「既に起動しています！」ってエラーが出る
 
+![スクリーンショット](https://github.com/user-attachments/assets/114bfccd-e36f-468f-9f9c-e13a3a450344)
+
 まず、タスクトレイに memento がいないか確認してみてください。
 
 いたら既に起動しているので、「OK」で消しちゃっていいやつです。
+
+```
+%userprofile%\AppData\Roaming\memento
+```
