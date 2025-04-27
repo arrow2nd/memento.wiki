@@ -16,7 +16,13 @@
 
 ## 🏃 実行するには
 
-ダウンロードした実行ファイルを起動するとこんなダイアログが出るかもしれません。
+ダウンロードした zip ファイルを展開して、中にある exe ファイルをなんか良いところに配置してください。
+
+アイコンをダブルクリックで起動できます。
+
+> [自動起動について](#パソコン起動時に自動で起動させたい) も合わせてご参照ください！
+
+### なんか怖そうなやつでた
 
 ![image](https://github.com/user-attachments/assets/c267bcf3-52d2-4e73-bfeb-b8528bd09244)
 
@@ -62,34 +68,16 @@ OneDriveで同期している場合などは、起動時にこんなダイアロ
 
 ### パソコン起動時に自動で起動させたい
 
-`Windowsキー + R` を押してファイル名を指定して実行を開きます。
-入力欄に以下を入力してEnterを押してください。
-```
-shell:startup
-```
+なんか良い感じのところに memento の exe ファイルを置いて、ダブルクリックで起動します。
 
-![image](https://github.com/user-attachments/assets/470e02b9-8e8b-481c-83e1-864a12bc691d)
+タスクトレイからアイコンを探してクリック、`設定 > 自動起動` にチェックを入れます。
 
-するとスタートアップフォルダが開くはずです。
+![Group 15](https://github.com/user-attachments/assets/0f77a57f-0e90-496c-a202-773613c262be)
 
-![image](https://github.com/user-attachments/assets/36caddd7-4c43-4bc9-8dd6-fc1277147725)
-
-なんか良い感じのところに置いた memento の実行ファイルを右クリックして、「その他のオプションを確認」をクリックします。
-
-![image](https://github.com/user-attachments/assets/f342567d-aef3-401e-ae2c-403b6bcd417a)
-
-メニューが変わるので、「ショートカットを作成」をクリックします。
-
-![image](https://github.com/user-attachments/assets/5c661a9a-450f-44a1-a200-cb9c6221a89b)
-
-ショートカットが作成されるので、それをスタートアップフォルダへ移動させます。
-
-![image](https://github.com/user-attachments/assets/a07f6332-b9b7-414c-b8ef-d23bf683a7b9)
-
-これで自動で起動するようになります 🙌
+これで完了です！
 
 > [!IMPORTANT]  
-> なんか良い感じのところに置いた memento の実行ファイルは削除しないでください！
+> なんか良い感じのところに置いた memento の exe ファイルは削除しないでください！
 
 ### 「既に起動しています！」ってエラーが出る
 
