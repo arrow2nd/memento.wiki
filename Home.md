@@ -4,7 +4,7 @@
 
 ![Frame 19](https://github.com/user-attachments/assets/f3ae812f-6e41-4d29-af61-cd5483c66249)
 
-## 🧰 機能について詳しく
+## 🧰 機能について
 
 ### 写真をワールド毎に整理
 - `写真のフォルダ/YYYY-MM/[ワールド名]/` 以下に写真を移動します。
