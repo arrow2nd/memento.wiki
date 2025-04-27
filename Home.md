@@ -1,7 +1,16 @@
 # 📝 概要
 
-![Frame 7](https://github.com/user-attachments/assets/1d4f7230-0c95-49df-953e-f84fc2431051)
-![Frame 8](https://github.com/user-attachments/assets/4d92bd4a-1d2e-41d1-a4f8-b57f6a3f32a2)
+![Frame 19](https://github.com/user-attachments/assets/f3ae812f-6e41-4d29-af61-cd5483c66249)
+
+# 🧰 機能の詳細
+
+## 写真をワールド毎に整理
+- `写真のフォルダ/YYYY-MM/[ワールド名]/` 以下に写真を移動します。
+
+## JPEG変換 & 撮影日時埋め込み
+- 「JPEGに変換」にチェックを入っている場合のみ、撮影日時を埋め込みます。
+  - ![Group 10](https://github.com/user-attachments/assets/a6fc50a4-e287-4bbe-93ac-ecd42f7dd1e3)
+- チェックを外すとPNGのままで、ファイルの移動のみを行います。
 
 # 🏃 実行手順
 
@@ -27,7 +36,7 @@ OneDriveで同期している場合などは、起動時にこんなダイアロ
 その場合は、「OK」を押したら表示される選択画面で VRChat の写真が保存されているフォルダを選択してください。
 
 > [!IMPORTANT]  
-> この際「2025-04」みたいな日付のフォルダではなく、その1つ上のフォルダ (たぶん「VRChat」って名前のはず) を選んでください。
+> 「2025-04」みたいな日付のフォルダではなく、その1つ上のフォルダ (たぶん「VRChat」って名前のはず) を選んでください。
 
 <img width="474" alt="image" src="https://github.com/user-attachments/assets/3cd9db77-8340-46c5-bedf-3e501fcba13b" />
 
@@ -61,5 +70,3 @@ shell:startup
 
 > [!IMPORTANT]  
 > なんか良い感じのところに置いた memento の実行ファイルは削除しないでください！
->
-> 新しいバージョンに移行する際や、実行ファイルの場所を移動した際には、前のショートカットを削除してこの手順をやり直す必要があります (たぶん)
