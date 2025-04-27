@@ -28,7 +28,7 @@
 
 ![image](https://github.com/user-attachments/assets/3892b0f8-c5ea-4674-9bce-6bded733253f)
 
-## 🆙 アップデート方法
+## 🆙 アップデートするには
 はじめに起動中の memento を終了しておきます。
 
 ![Group 11](https://github.com/user-attachments/assets/baded189-8cff-437e-8c88-e408c68e0779)
